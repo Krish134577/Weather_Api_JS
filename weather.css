@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Text:wght@200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TASA+Orbiter:wght@400..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    /* font-family: "Mozilla Text", sans-serif; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(wallhaven-5wmkv8_1920x1080.png); 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-color: #212121; */
+}
+
+#WeatherDiv{
+    height: 70vh;
+    width: 60vh; 
+    display: flex; 
+    justify-content: space-between;
+    flex-direction: column; 
+    backdrop-filter: blur(50px);
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px 0px black;
+    border: 1px solid #5b5b5b;
+    padding: 5px;
+
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#inputDiv{
+    width: 100%;
+    height: 75%;
+    border: 2px solid rgb(0, 155, 140);
+    margin: 2px;  
+    padding: 5px 0px;
+    margin: 15px 5px 0px 15px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: row;
+}
+
+#searchIcon{  
+    /* font-weight: bold; */
+    font-size: 20px;
+    margin: 7px; 
+}
+
+#cityInput{
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: "Open Sans", sans-serif;   
+    border: none;
+}
+
+#cityInput:focus{               /*Here i learn new thing that whenever we click on input it creat a border or outline automatically to remove it this is the code*/
+    outline: none;
+}
+ 
+.switchLoc{
+    padding: 10px 12px;
+    height: min-content;
+    width: min-content; 
+    margin-top: 15px;
+    font-size: 24px;
+    border: 2px solid ;
+    margin-right: 5px;
+    border-radius: 5px;
+    border-color: rgb(0, 155, 140);
+    color: white;
+    transition: all 0.4s ease;
+
+}
+
+.switchLoc:hover{
+    background-color: rgb(0, 155, 140);
+    color: black; 
+}
+
+#content{
+    height: 70%;
+    margin: 5px; 
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    flex-direction: column;
+}
+ 
+#bigicon{
+    height: 50%;
+    width: 45%;
+    object-fit: contain;
+    margin-top: -40px;
+    margin-left: 10px; 
+}
+
+#tempDiv{
+    font-size: 32px;
+    font-family: "Open Sans", sans-serif; 
+    font-weight: 600;
+    text-align: center;
+    margin: 10px;
+    margin-top: -5px;
+    margin-bottom: -50px; 
+}
+
+#tempDeg{
+    margin-left: -5px;
+}
+
+#otherinfoDiv{
+    height: 15%;
+    width: 100%; 
+    position: relative;
+    bottom: -50px;
+     
+}
+
+/* .footerDivs{
+    height: 100%;
+    width:  20%; 
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    font-family: "Open Sans", sans-serif;  
+    font-size: 14px;
+    font-weight: 600;
+} */
+
+.icondivs{ 
+    height: 70%;
+    width: 70%;
+    margin: 2px 2px;
+    object-fit: contain; 
+}
+
+#coordsDiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 10px;   
+}
+
+.coords{ 
+    margin: 2px;  
+    padding: 5px 0px; 
+    border-radius: 6px;
+    width: 30%;
+    height: 100%;
+    padding: 5px 10px;
+    border: 2px solid rgb(0, 155, 140);
+
+}
+
+.coords:focus{
+    outline: none;
+}
+
+
+.footer {
+    white-space: wrap !important;
+    height: 26%;
+    width: 100%;    /* keep children on one line */
+    overflow-x: auto;
+    overflow-y: hidden; 
+    display: flex;  
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+
+
+.footer > .footerDivs { 
+padding: 0px 20px 10px 20px;
+width: auto !important;
+display: inline-block ;  /*key for nowrap approach*/
+height: max-content;
+margin: 5px; 
+font-family: "Open Sans", sans-serif;  
+font-size: 12px;
+font-weight: 600;     
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+flex-wrap: wrap; 
+transition: all 0.3s ease;
+
+}
+
+.footerDivs:hover{ 
+    transform: scale(1.2);
+     
+}
+
+/* .extraclass{  
+    margin: 20px !important;
+    transform: scale(1.4, 1.5);
+    font-size: 10px !important;
+    transition: all 0.3s ease !important;
+     
+} */
+
+/* .extraclass:hover{
+    transform: scale(1.5, 1.5) !important;
+} */
+
+#otherinfoDiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-family: "Open Sans", sans-serif;  
+    font-weight: bold;
+}
+
+@media (max-width: 450px) {
+    #WeatherDiv{
+        height: 75vh;
+        width: 45vh; 
+    }
+}
